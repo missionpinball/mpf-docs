@@ -53,6 +53,35 @@ working directory (containing the config file that `config:` entry is
 from. If that fails then it will try the last known good directory that
 worked for a config file.
 
+## Config Merging Behavior
+
+When MPF merges settings from multiple config files, dictionaries are merged
+recursively and lists are combined (appended) by default. You can override
+this behavior using special directive keys:
+
+* **Overwrite a dictionary:** Add `_overwrite: true` inside the dictionary to
+  replace the existing dictionary instead of merging keys:
+  ``` yaml
+  slide_player:
+    _overwrite: true
+    my_event: my_slide
+  ```
+* **Overwrite a list:** Add `- _overwrite: true` as the first item in the list
+  to replace the existing list instead of appending to it:
+  ``` yaml
+  some_list_setting:
+    - _overwrite: true
+    - item_1
+    - item_2
+  ```
+* **Delete a dictionary key:** Add `_delete: true` inside a dictionary section
+  to remove that key from the merged configuration:
+  ``` yaml
+  some_section:
+    key_to_remove:
+      _delete: true
+  ```
+
 ## Related How To guides
 
 * [Layering Modes Example](../game_design/mode_layering.md)
