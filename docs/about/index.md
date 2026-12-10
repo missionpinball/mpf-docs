@@ -13,10 +13,18 @@ supporting just about every pinball hardware platform out there, and allowing
 people to create high-quality and full-featured pinball machine software
 without having to "reinvent the wheel" to build everything from scratch.
 
-MPF is what it is today due to the efforts of many people. We owe special shout outs to
-Jan Kantert who ran the whole project from 2017-2022,
-Quinn Capen who did a lot of the Media Controller and wrote the custom sound engine,
-and Anthony van Winkle who wrote the Godot Media Controller (GMC) and is the current project maintainer.
+MPF is what it is today due to the efforts of many people.
+We owe special shout outs to:
+
+Brian, for founding the project,
+
+Jan Kantert, who ran the whole project from 2017-2022,
+
+Quinn Capen, who did a lot of the Media Controller and wrote the custom sound engine,
+
+Anthony van Winkle, author of the Godot Media Controller (GMC) and current Lead Maintainer,
+
+and Alex Lobascio, current Release Manager and architect for [1.0](https://github.com/missionpinball/mpf/issues/2124)!
 
 MPF has been used in hundreds of pinball machine showcase (mostly homebrew,
 though a few commercial machines run it.) See the [showcase page](../showcase/index.md)
