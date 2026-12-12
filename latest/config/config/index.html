@@ -21952,6 +21952,17 @@ icons & this code generated via https://realfavicongenerator.net
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#config-merging-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Config Merging Behavior
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#related-how-to-guides" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -48569,6 +48580,17 @@ icons & this code generated via https://realfavicongenerator.net
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#config-merging-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Config Merging Behavior
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#related-how-to-guides" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -48661,6 +48683,31 @@ note that the framework will attempt to load the file from the current
 working directory (containing the config file that <code>config:</code> entry is
 from. If that fails then it will try the last known good directory that
 worked for a config file.</p>
+<h2 id="config-merging-behavior">Config Merging Behavior</h2>
+<p>When MPF merges settings from multiple config files, dictionaries are merged
+recursively and lists are combined (appended) by default. You can override
+this behavior using special directive keys:</p>
+<ul>
+<li><strong>Overwrite a dictionary:</strong> Add <code>_overwrite: true</code> inside the dictionary to
+  replace the existing dictionary instead of merging keys:
+  <div class="highlight"><pre><span></span><code><span class="nt">slide_player</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">_overwrite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">my_event</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">my_slide</span>
+</code></pre></div></li>
+<li><strong>Overwrite a list:</strong> Add <code>- _overwrite: true</code> as the first item in the list
+  to replace the existing list instead of appending to it:
+  <div class="highlight"><pre><span></span><code><span class="nt">some_list_setting</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">_overwrite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">item_1</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">item_2</span>
+</code></pre></div></li>
+<li><strong>Delete a dictionary key:</strong> Add <code>_delete: true</code> inside a dictionary section
+  to remove that key from the merged configuration:
+  <div class="highlight"><pre><span></span><code><span class="nt">some_section</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">key_to_remove</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">_delete</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</code></pre></div></li>
+</ul>
 <h2 id="related-how-to-guides">Related How To guides</h2>
 <ul>
 <li><a href="../../game_design/mode_layering/">Layering Modes Example</a></li>
