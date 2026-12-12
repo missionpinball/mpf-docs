@@ -27,7 +27,7 @@ any changes to your config files.
 
 ## Updating your config files to the latest version
 
-MPF includes a config file migration tool that can automatically migrate
+Very old versions of MPF includes a config file migration tool that can automatically migrate
 your config files to the latest version.
 
 ## Which versions of MPF require which config_versions?

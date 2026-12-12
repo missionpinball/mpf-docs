@@ -104,7 +104,6 @@ details and command-line options.
 * [mpf (default)](commands/mpf.md) (Game is assumed when no command is given)
 * [mpf mc](commands/mc.md) (Starts the MPF Media Controller)
 * [mpf both](commands/both.md) (Starts both the MPF engine and media controller at the same time)
-* [mpf migrate](commands/migrate.md) (Migrates older config and show files to the current version)
 * [mpf hardware](commands/hardware.md) (Scan, inspect and configure hardware)
 * [mpf service](commands/service.md) (Service command line interface)
 * [mpf build](commands/build.md) (Build production bundles)
