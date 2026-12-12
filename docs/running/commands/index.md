@@ -80,19 +80,16 @@ $ mpf hardware firmware_update
 ## Full Command Reference
 
 * [mpf both](both.md)
-* [mpf core](core.md)
 * [mpf diagnosis](diagnosis.md)
 * [mpf game](game.md)
 * [mpf (default)](mpf.md)
 * [mpf mc](mc.md)
 * [mpf imc](imc.md)
-* [mpf migrate](migrate.md)
 * [mpf monitor](monitor.md)
 * [mpf hardware](hardware.md)
 * [mpf service](service.md)
 * [mpf build](build.md)
 * [mpf test](test.md)
-* [mpf format](format.md)
 
 There are over a dozen commands for `mpf`, but it is also possible to run `$ mpf` without
 writing a command name at all. If you do not use any of the specific command names,
