@@ -23,7 +23,7 @@ icons & this code generated via https://realfavicongenerator.net
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@ icons & this code generated via https://realfavicongenerator.net
     
       <link rel="stylesheet" href="../../stylesheets/mpf.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -22495,6 +22495,28 @@ icons & this code generated via https://realfavicongenerator.net
 </li>
         
           <li class="md-nav__item">
+  <a href="#name_start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        name_start:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#name_template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        name_template:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#number_start" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -22598,6 +22620,28 @@ icons & this code generated via https://realfavicongenerator.net
     <span class="md-ellipsis">
       
         label:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tag_start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tag_start:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tag_template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tag_template:
       
     </span>
   </a>
@@ -48740,6 +48784,28 @@ icons & this code generated via https://realfavicongenerator.net
 </li>
         
           <li class="md-nav__item">
+  <a href="#name_start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        name_start:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#name_template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        name_template:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#number_start" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -48850,6 +48916,28 @@ icons & this code generated via https://realfavicongenerator.net
 </li>
         
           <li class="md-nav__item">
+  <a href="#tag_start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tag_start:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tag_template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tag_template:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#tags" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -48945,6 +49033,14 @@ yet.)</p>
 <p>Single value, type: <code>number</code> (will be converted to floating point).
 Defaults to empty.</p>
 <p>The "y" position of the center of the ring.</p>
+<h3 id="name_start">name_start:</h3>
+<p>Single value, type: <code>integer</code>. Default: <code>0</code></p>
+<p>The starting number used when naming the generated lights in the ring. By default, lights are named <code>(light_ring_name)_light_0</code>, <code>(light_ring_name)_light_1</code>, etc., counting up from <code>name_start:</code>.</p>
+<h3 id="name_template">name_template:</h3>
+<p>Single value, type: <code>string</code>. Defaults to empty.</p>
+<p>By default, MPF names generated lights using the schema <code>(light_ring_name)_light_(light_number)</code>. You can use <code>name_template:</code> to customize the light names using Python string formatting.</p>
+<p>Use <code>{}</code> (or <code>{:03d}</code> for zero-padding) as a placeholder for the light's name index, or use <code>{name}</code> and <code>{number}</code> to reference both the ring name and the index.</p>
+<p>For example, a ring with <code>name_start: 1</code> and <code>name_template: ring_led_{:02d}</code> will create lights named <code>ring_led_01</code>, <code>ring_led_02</code>, and so on.</p>
 <h3 id="number_start">number_start:</h3>
 <p>Single value, type: <code>integer</code>. Default: <code>0</code></p>
 <p>The integer value for the number for the first LED in the ring. (MPF
@@ -48993,10 +49089,17 @@ Default: <code>basic</code></p>
 <h3 id="label">label:</h3>
 <p>Single value, type: <code>string</code>. Default: <code>%</code></p>
 <p>Name of this device in service mode.</p>
+<h3 id="tag_start">tag_start:</h3>
+<p>Single value, type: <code>integer</code>. Default: <code>0</code></p>
+<p>The starting number used when generating per-light tags via <code>tag_template:</code>.</p>
+<h3 id="tag_template">tag_template:</h3>
+<p>Single value, type: <code>string</code>. Defaults to empty.</p>
+<p>An optional template used to assign an index-based tag to each generated light in the ring using Python string formatting.</p>
+<p>Use <code>{}</code> (or <code>{:02d}</code> for zero-padding) as a placeholder for the light's tag index (starting at <code>tag_start:</code>), or use <code>{name}</code> and <code>{number}</code> to reference both the ring name and the tag index.</p>
 <h3 id="tags">tags:</h3>
 <p>List of one (or more) values, each is a type: <code>string</code>. Defaults to
 empty.</p>
-<p>Not used.</p>
+<p>Any tags listed here are applied to all generated lights in the ring (in addition to the ring's own name, which is always added as a tag).</p>
 <hr>
 <div class="admonition question">
 <p class="admonition-title">Something missing or wrong? You can fix it!</p>
