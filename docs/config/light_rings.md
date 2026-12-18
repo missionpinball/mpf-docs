@@ -58,6 +58,22 @@ Defaults to empty.
 
 The "y" position of the center of the ring.
 
+### name_start:
+
+Single value, type: `integer`. Default: `0`
+
+The starting number used when naming the generated lights in the ring. By default, lights are named `(light_ring_name)_light_0`, `(light_ring_name)_light_1`, etc., counting up from `name_start:`.
+
+### name_template:
+
+Single value, type: `string`. Defaults to empty.
+
+By default, MPF names generated lights using the schema `(light_ring_name)_light_(light_number)`. You can use `name_template:` to customize the light names using Python string formatting.
+
+Use `{}` (or `{:03d}` for zero-padding) as a placeholder for the light's name index, or use `{name}` and `{number}` to reference both the ring name and the index.
+
+For example, a ring with `name_start: 1` and `name_template: ring_led_{:02d}` will create lights named `ring_led_01`, `ring_led_02`, and so on.
+
 ### number_start:
 
 Single value, type: `integer`. Default: `0`

@@ -65,6 +65,22 @@ The distance between individual LEDs (in relative size to the x/y
 coordinates of the `start_x:` and `start_y:` positions. This is used for
 the calculation of x/y positions of individual LEDs only.
 
+### name_start:
+
+Single value, type: `integer`. Default: `0`
+
+The starting number used when naming the generated lights in the stripe. By default, lights are named `(light_stripe_name)_light_0`, `(light_stripe_name)_light_1`, etc., counting up from `name_start:`.
+
+### name_template:
+
+Single value, type: `string`. Defaults to empty.
+
+By default, MPF names generated lights using the schema `(light_stripe_name)_light_(light_number)`. You can use `name_template:` to customize the light names using Python string formatting.
+
+Use `{}` (or `{:03d}` for zero-padding) as a placeholder for the light's name index, or use `{name}` and `{number}` to reference both the stripe name and the index.
+
+For example, a stripe with `name_start: 1` and `name_template: backbox_light_{:03d}` will create lights named `backbox_light_001`, `backbox_light_002`, and so on.
+
 ### number_start:
 
 Single value, type: `integer`. Default: `0`
