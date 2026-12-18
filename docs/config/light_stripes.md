@@ -160,7 +160,25 @@ Single value, type: `string`. Default: `%`
 
 Name of this device in service mode.
 
+### tag_start:
+
+Single value, type: `integer`. Default: `0`
+
+The starting number used when generating per-light tags via `tag_template:`.
+
+### tag_template:
+
+Single value, type: `string`. Defaults to empty.
+
+An optional template used to assign an index-based tag to each generated light in the stripe using Python string formatting.
+
+Use `{}` (or `{:02d}` for zero-padding) as a placeholder for the light's tag index (starting at `tag_start:`), or use `{name}` and `{number}` to reference both the stripe name and the tag index.
+
+This is useful when arranging multiple stripes into a 2D matrix—for example, giving each row stripe `tag_start: 1` and `tag_template: col_{:02d}` lets you address lights either by row (using the stripe name) or by column (using `col_01`, `col_02`, etc.).
+
 ### tags:
 
 List of one (or more) values, each is a type: `string`. Defaults to
 empty.
+
+Any tags listed here are applied to all generated lights in the stripe (in addition to the stripe's own name, which is always added as a tag).

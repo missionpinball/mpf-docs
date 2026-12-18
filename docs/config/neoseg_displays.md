@@ -130,12 +130,22 @@ Single value, type: `string`. Default: `%`
 
 Name of this device in service mode.
 
+### tag_start:
+
+Single value, type: `integer`. Default: `0`
+
+The starting number used when generating per-light tags via `tag_template:`.
+
+### tag_template:
+
+Single value, type: `string`. Defaults to empty.
+
+An optional template used to assign an index-based tag to each generated segment light in the display using Python string formatting.
+
+Use `{}` (or `{:02d}` for zero-padding) as a placeholder for the light's tag index (starting at `tag_start:`), or use `{name}` and `{number}` to reference both the display name and the tag index.
+
 ### tags:
 
 List of one (or more) values, each is a type: `string`. Defaults to empty.
 
---8<-- "todo.md"
-
-## Related How To guides
-
---8<-- "todo.md"
+Any tags listed here are applied to all generated segment lights in the display (in addition to the display's own name, which is always added as a tag).
