@@ -40,6 +40,20 @@ See as well these examples in the [Cobra serial segment display](../hardware/opp
 The following sections are optional in the `neoseg_displays:` section of
 your config. (If you don't include them, the default will be used).
 
+### name_start:
+
+Single value, type: `integer`. Default: `0`
+
+The starting number used when naming the generated segment lights in the display. By default, lights are named `(neoseg_display_name)_light_0`, `(neoseg_display_name)_light_1`, etc., counting up from `name_start:`.
+
+### name_template:
+
+Single value, type: `string`. Defaults to empty.
+
+By default, MPF names generated lights using the schema `(neoseg_display_name)_light_(light_number)`. You can use `name_template:` to customize the light names using Python string formatting.
+
+Use `{}` (or `{:03d}` for zero-padding) as a placeholder for the light's name index, or use `{name}` and `{number}` to reference both the display name and the index.
+
 ### number_start:
 
 Single value, type: `integer`. Default: `0`
