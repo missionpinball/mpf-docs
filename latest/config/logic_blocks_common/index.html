@@ -22728,6 +22728,17 @@ icons & this code generated via https://realfavicongenerator.net
 </li>
       
         <li class="md-nav__item">
+  <a href="#logic_block_timeout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        logic_block_timeout:
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#related-how-to-guides" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -48699,6 +48710,17 @@ icons & this code generated via https://realfavicongenerator.net
 </li>
       
         <li class="md-nav__item">
+  <a href="#logic_block_timeout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        logic_block_timeout:
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#related-how-to-guides" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -48801,6 +48823,16 @@ action.</p>
 start disabled. If you omit this the device will start enabled unless
 you specify <code>enable_events</code> in which case the device will start
 disabled.</p>
+<h2 id="logic_block_timeout">logic_block_timeout:</h2>
+<p>Single value, type: <code>time string (ms)</code>
+(<a href="../instructions/time_strings/">Instructions for entering time strings</a>). Default: <code>0</code></p>
+<p>Time after the logic block is enabled, reset, or hit before it automatically
+resets its progress back to its starting value and posts the
+<a href="../../events/name_timeout/"><code>(logicblock_name)_timeout</code></a> event.</p>
+<p>If set to <code>0</code> (the default), the logic block will never time out. Note that
+this only resets the progress of the logic block; it does not disable it, and
+the timeout timer will not start again until the logic block is hit, reset,
+or re-enabled.</p>
 <h2 id="related-how-to-guides">Related How To guides</h2>
 <ul>
 <li><a href="../../game_logic/logic_blocks/accruals/">accruals:</a></li>
