@@ -108,6 +108,20 @@ start disabled. If you omit this the device will start enabled unless
 you specify `enable_events` in which case the device will start
 disabled.
 
+## logic_block_timeout:
+
+Single value, type: `time string (ms)`
+([Instructions for entering time strings](instructions/time_strings.md)). Default: `0`
+
+Time after the logic block is enabled, reset, or hit before it automatically
+resets its progress back to its starting value and posts the
+[`(logicblock_name)_timeout`](../events/name_timeout.md) event.
+
+If set to `0` (the default), the logic block will never time out. Note that
+this only resets the progress of the logic block; it does not disable it, and
+the timeout timer will not start again until the logic block is hit, reset,
+or re-enabled.
+
 ## Related How To guides
 
 * [accruals:](../game_logic/logic_blocks/accruals.md)
