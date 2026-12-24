@@ -49056,12 +49056,12 @@ controller.</p>
 <h3 id="-c-lowercase">-c (lowercase)</h3>
 <p>Specifies the name of the config file (or files) to load. Default
 <code>config.yaml</code> is used if this option is omitted. You do not have to
-specify the .yaml extension.</p>
+specify the .yaml extension. Note that it is not sufficient only to specify the config file, you still have to run your command either from inside the machine folder or specify the <a href="../#machine_folder">machine folder</a> as your first argument.</p>
 <p>Examples:</p>
-<p>Run MPF and load the config file <code>config/config.yaml</code>:</p>
+<p>Run MPF (from inside the machine folder) and load the config file <code>config/config.yaml</code>:</p>
 <div class="highlight"><pre><span></span><code>$<span class="w"> </span>mpf<span class="w"> </span>game
 </code></pre></div>
-<p>Run MPF and load the config file <code>config/nodisplay.yaml</code>:</p>
+<p>Run MPF (from inside the machine folder) and load the config file <code>config/nodisplay.yaml</code>:</p>
 <div class="highlight"><pre><span></span><code>$<span class="w"> </span>mpf<span class="w"> </span>game<span class="w"> </span>-c<span class="w"> </span>nodisplay
 </code></pre></div>
 <p>You can also chain multiple config files together by specifying a
