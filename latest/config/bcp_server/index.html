@@ -48677,7 +48677,8 @@ to <a href="../../examples/">config file examples</a> for more examples of real 
 you configure listeners for incoming BCP connections.</p>
 <h2 id="required-settings">Required settings</h2>
 <p>The following sections are required in the <code>bcp_server:</code> section of your
-config:</p>
+config. Each BCP server entry must have a name; you can reuse the default name <code>url_style</code> or provide any other name.</p>
+<p>Note, if you use some other name than the default (<code>localhost:5051</code>), then that default will still be active. if you try to use this port with a different configuration entry then you may run into an <code>address already in use</code> error.</p>
 <h3 id="type">type:</h3>
 <p>Single value, type: <code>string</code>.</p>
 <p>The class to implement the transport. Use
@@ -48688,11 +48689,11 @@ BCP protocol.</p>
 config. (If you don't include them, the default will be used).</p>
 <h3 id="ip">ip:</h3>
 <p>Single value, type: <code>string</code>.</p>
-<p>The IP to bind the server on. Starting in MPF 0.33, you can use
-<code>ip: None</code> and MPF will listen for incoming connections on all network
+<p>The IP to bind the server on. You can use
+<code>ip: 0.0.0.0</code> and MPF will listen for incoming connections on all network
 interfaces.</p>
 <h3 id="port">port:</h3>
-<p>Single value, type: <code>integer</code>. Default: <code>5050</code></p>
+<p>Single value, type: <code>integer</code>. Default: <code>5051</code></p>
 <p>The port to listen for incoming connections.</p>
 <h2 id="related-how-to-guides">Related How To guides</h2>
 <ul>
