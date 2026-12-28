@@ -17,7 +17,9 @@ you configure listeners for incoming BCP connections.
 ## Required settings
 
 The following sections are required in the `bcp_server:` section of your
-config:
+config. Each BCP server entry must have a name; you can reuse the default name `url_style` or provide any other name.
+
+Note, if you use some other name than the default (`localhost:5051`), then that default will still be active. if you try to use this port with a different configuration entry then you may run into an `address already in use` error.
 
 ### type:
 
@@ -36,13 +38,13 @@ config. (If you don't include them, the default will be used).
 
 Single value, type: `string`.
 
-The IP to bind the server on. Starting in MPF 0.33, you can use
-`ip: None` and MPF will listen for incoming connections on all network
+The IP to bind the server on. You can use
+`ip: 0.0.0.0` and MPF will listen for incoming connections on all network
 interfaces.
 
 ### port:
 
-Single value, type: `integer`. Default: `5050`
+Single value, type: `integer`. Default: `5051`
 
 The port to listen for incoming connections.
 
