@@ -19,7 +19,7 @@ you configure listeners for incoming BCP connections.
 The following sections are required in the `bcp_server:` section of your
 config. Each BCP server entry must have a name; you can reuse the default name `url_style` or provide any other name.
 
-Note, if you use some other name then the default (`localhost:5051`), then that default will still be active. if you try to use this port with a different configuration entry then you may run into an `address already in use` error.
+Note, if you use some other name than the default (`localhost:5051`), then that default will still be active. if you try to use this port with a different configuration entry then you may run into an `address already in use` error.
 
 ### type:
 
