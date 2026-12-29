@@ -153,6 +153,7 @@ nav:
     - MPF command launcher: running/mpf.md
     - Commands:
       - running/commands/index.md
+      - mpf help: running/commands/help.md
       - mpf both: running/commands/both.md
       - mpf diagnosis: running/commands/diagnosis.md
       - mpf game: running/commands/game.md

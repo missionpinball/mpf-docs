@@ -100,6 +100,7 @@ Here's a list of valid MPF commands. Click on any one of them for full
 details and command-line options.
 
 * [MPF command-line utility](mpf.md) (Starts the MPF game engine and other commands)
+* [mpf help](commands/help.md) (Shows help; either the command list or a specific command's options)
 * [mpf game](commands/game.md) (Starts the MPF engine)
 * [mpf (default)](commands/mpf.md) (Game is assumed when no command is given)
 * [mpf mc](commands/mc.md) (Starts the MPF Media Controller)
