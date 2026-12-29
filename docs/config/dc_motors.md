@@ -12,7 +12,7 @@ title: "dc_motors: Config Reference"
 |[mode](instructions/mode_config.md) config files|**NO** :no_entry_sign:|
 
 The `dc_motors:` section of your config is where you specify any DC motor
-devices in your machine, as well as configuring the control events 
+devices in your machine, as well as configuring the control events
 that will cause the dc_motors to activate.
 
 Note that most platforms use `coils:` instead, along with `coil_player:`;
@@ -94,9 +94,9 @@ Dict of platform specific settings. Consult your platform documentation for thos
 ### control_events:
 
 Dict of one (or more) values, each is a type:
-`dc_motors_pulse_settings:`, described below. Defaults to empty.
+`dc_motor_pulse_settings:`, described below. Defaults to empty.
 
-Control events to manage the behavior of the motor. 
+Control events to manage the behavior of the motor.
 
 ### dc_motor_pulse_settings:
     action: single|enum(pulse,stop)|pulse
