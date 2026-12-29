@@ -79,6 +79,7 @@ $ mpf hardware firmware_update
 
 ## Full Command Reference
 
+* [mpf help](help.md)
 * [mpf both](both.md)
 * [mpf diagnosis](diagnosis.md)
 * [mpf game](game.md)
@@ -91,11 +92,13 @@ $ mpf hardware firmware_update
 * [mpf build](build.md)
 * [mpf test](test.md)
 
-There are over a dozen commands for `mpf`, but it is also possible to run `$ mpf` without
+There are many commands for `mpf`, and it is also possible to run `$ mpf` without
 writing a command name at all. If you do not use any of the specific command names,
 you are [defaulted](mpf.md) to `game`.
 
 So `$ mpf` by itself is the same as `$ mpf game`.
+
+To see a list of commands, run `mpf help`. To see help for a specific command, try `mpf help <command>`.
 
 
 ## Optional Arguments
