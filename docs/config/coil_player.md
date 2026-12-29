@@ -80,7 +80,7 @@ Defaults to empty.
 This setting lets you control how much power is sent to the coil when
 it's "held" in the on position. This is an float value from 0-1 (i.e.
 0% power to 100% power) which controls the relative power. If not set it
-will use `default_hold_power` of the [coils:](coils.md).
+will use `default_hold_power` of the [coils:](coils.md) or base [mpf:default_hold_power](mpf.md#default_hold_power) value.
 
 ### max_wait_ms:
 

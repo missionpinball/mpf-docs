@@ -90,7 +90,8 @@ your log file.
 
 ### default_hold_power:
 
-Single value, type: `float(0,1)`. Defaults to empty.
+Single value, type: `number` or `template` (will be converted to floating point;
+[Instructions for entering templates](instructions/dynamic_values.md)). Defaults to empty.
 
 This setting lets you control how much power is sent to the coil when
 it's "held" in the on position. This is an float value from 0-1 (i.e.
@@ -108,6 +109,8 @@ worry about this section.
 
 This provides the default value for any enable calls on the coil.
 Devices might call enable with a different power setting.
+
+As of MPF 0.82/0.59, this value can be used as a template, so settings may be used to control PWM.
 
 ### default_pulse_ms:
 

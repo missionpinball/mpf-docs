@@ -71,6 +71,16 @@ amounts of CPU significantly. We recommand to keep this at least at 50Hz
 or you will loose switch hits. For smooth game play aim at 100Hz.
 Everything above that will mostly only reduce switch latency.
 
+### default_hold_power:
+
+Single value, type: `float(0,1)`. Defaults to empty.
+
+!!! info ""
+
+    mpf:default_hold_power is available starting in MPF 0.82/0.59
+
+The default default_hold_power for all coils when not overwritten by the coil configuration or coil_player.
+
 ### default_pulse_ms:
 
 Single value, type: `integer`. Default: `10`
