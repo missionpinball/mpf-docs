@@ -49194,7 +49194,8 @@ not have <em>default_hold_power</em> configured or <em>allow_enabled</em> set to
 then the coil will not actually be enabled and you'll get an error in
 your log file.</p>
 <h3 id="default_hold_power">default_hold_power:</h3>
-<p>Single value, type: <code>float(0,1)</code>. Defaults to empty.</p>
+<p>Single value, type: <code>number</code> or <code>template</code> (will be converted to floating point;
+<a href="../instructions/dynamic_values/">Instructions for entering templates</a>). Defaults to empty.</p>
 <p>This setting lets you control how much power is sent to the coil when
 it's "held" in the on position. This is an float value from 0-1 (i.e.
 0% power to 100% power) which controls the relative power.</p>
@@ -49209,6 +49210,7 @@ a coil is just pulsed (which is most of them), then you don't need to
 worry about this section.</p>
 <p>This provides the default value for any enable calls on the coil.
 Devices might call enable with a different power setting.</p>
+<p>As of MPF 0.82/0.59, this value can be used as a template, so settings may be used to control PWM.</p>
 <h3 id="default_pulse_ms">default_pulse_ms:</h3>
 <p>Single value, type: <code>time string (ms) or template</code>
 (<a href="../instructions/time_strings/">Instructions for entering time strings</a> and

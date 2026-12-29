@@ -48906,7 +48906,7 @@ to <a href="../../examples/">config file examples</a> for more examples of real 
 </tbody>
 </table>
 <p>The <code>dc_motors:</code> section of your config is where you specify any DC motor
-devices in your machine, as well as configuring the control events 
+devices in your machine, as well as configuring the control events
 that will cause the dc_motors to activate.</p>
 <p>Note that most platforms use <code>coils:</code> instead, along with <code>coil_player:</code>;
 at initial release, only the FAST 0051 EXP board supports the dc_motor config definition described on this page.</p>
@@ -48963,8 +48963,8 @@ and this coil is not connected to the default platform.</p>
 <p>Dict of platform specific settings. Consult your platform documentation for those settings.</p>
 <h3 id="control_events">control_events:</h3>
 <p>Dict of one (or more) values, each is a type:
-<code>dc_motors_pulse_settings:</code>, described below. Defaults to empty.</p>
-<p>Control events to manage the behavior of the motor. </p>
+<code>dc_motor_pulse_settings:</code>, described below. Defaults to empty.</p>
+<p>Control events to manage the behavior of the motor.</p>
 <h3 id="dc_motor_pulse_settings">dc_motor_pulse_settings:</h3>
 <pre><code>action: single|enum(pulse,stop)|pulse
 power: single|float|None
