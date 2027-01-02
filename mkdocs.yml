@@ -157,6 +157,7 @@ nav:
       - mpf both: running/commands/both.md
       - mpf diagnosis: running/commands/diagnosis.md
       - mpf game: running/commands/game.md
+      - mpf gmc: running/commands/gmc.md
       - mpf (default): running/commands/mpf.md
       - mpf mc: running/commands/mc.md
       - mpf imc: running/commands/imc.md
