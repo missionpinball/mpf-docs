@@ -83,6 +83,7 @@ $ mpf hardware firmware_update
 * [mpf both](both.md)
 * [mpf diagnosis](diagnosis.md)
 * [mpf game](game.md)
+* [mpf gmc](gmc.md)
 * [mpf (default)](mpf.md)
 * [mpf mc](mc.md)
 * [mpf imc](imc.md)
