@@ -183,3 +183,20 @@ Pause on exit. This is useful if you spawn MPF in a transient shell window that 
 
 Log to the specified syslog address. This can be a domain socket such as `/dev/og` on Linux or `/var/run/syslog` on Mac.
 Alternatively, you an specify `host:port` for remote logging over UDP.
+
+### -m, --monitor\[=args\] (*available in 0.82 and 0.59*)
+
+Launches [MPF Monitor](../../tools/monitor/index.md) alongside MPF as a separate process using the current machine folder. Requires `mpf-monitor` to be installed in your Python environment.
+
+You can optionally pass quoted command-line arguments to forward directly to `mpf-monitor` (for example, `--monitor='-c custom -is'` or `-m="-ip 127.0.0.1 -port 5052"`).
+
+Examples:
+
+``` shell
+\$ mpf game -m
+```
+
+``` shell
+\$ mpf game --monitor='-c custom -is'
+```
+
