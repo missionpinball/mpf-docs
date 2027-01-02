@@ -193,10 +193,9 @@ You can optionally pass quoted command-line arguments to forward directly to `mp
 Examples:
 
 ``` shell
-\$ mpf game -m
+mpf game -m
 ```
 
 ``` shell
-\$ mpf game --monitor='-c custom -is'
+mpf game --monitor='-c custom -is'
 ```
-
